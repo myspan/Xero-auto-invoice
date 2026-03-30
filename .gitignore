@@ -1,0 +1,17 @@
+# Environment variables (contains secrets)
+.env
+
+# Xero OAuth tokens (contains access/refresh tokens)
+token_store/tokens.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# macOS
+.DS_Store

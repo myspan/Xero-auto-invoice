@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:developer.xero.com)",
+      "WebFetch(domain:xero-python.readthedocs.io)",
+      "WebFetch(domain:pypi.org)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:docs.anthropic.com)",
+      "Bash(pip install:*)",
+      "Bash(pip3 install:*)",
+      "WebSearch",
+      "WebFetch(domain:devblog.xero.com)",
+      "WebFetch(domain:docs.codat.io)",
+      "WebFetch(domain:www.apideck.com)",
+      "WebFetch(domain:github.com)",
+      "Bash(mkdir -p ~/.claude/commands)",
+      "Bash(cp /Users/user/Documents/Xero-Skill/.claude/commands/xero-invoice.md ~/.claude/commands/xero-invoice.md)"
+    ]
+  }
+}
